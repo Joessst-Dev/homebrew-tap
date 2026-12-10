@@ -1,6 +1,6 @@
 cask "pr-helper" do
-  version "0.6.0"
-  sha256 "dbee47b0f1cf27345dbea65d05e5b0dd03b8b9dfcdbf890fd77d119db8ec9734"
+  version "0.7.0"
+  sha256 "e32a0f3a71c27ebef043ec25ddf142f84514839217163b7b6eb30d256df3885d"
 
   url "https://github.com/Joessst-Dev/pr-helper/releases/download/v#{version}/PR-Helper_#{version}_universal.dmg"
   name "PR Helper"
